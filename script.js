@@ -47,7 +47,7 @@ function appendMessage(sender, message) {
 }
 
 async function getBotResponse(userMessage) {
-  const API_KEY = "AQ.Ab8RN6L-yriDcowXihpzGr6dURPgbvaqbaMXD8r3F2lS0xS6yw";
+  const API_KEY = "YOUR_GEMINI_API_KEY";
 
   const API_URL =
     "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent";
